@@ -8,7 +8,7 @@ println(version)
 
 val javaVersion = 25
 
-val handlebarsVersion = "4.5.8"
+val handlebarsVersion = "4.6.0"
 val handlebarsJackson2Version = "4.3.1"
 val jacksonVersion = "2.23.0"
 val jaxbVersion = "4.0.9"
