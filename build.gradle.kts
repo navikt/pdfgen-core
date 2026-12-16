@@ -21,7 +21,7 @@ val verapdfVersion = "1.30.4"
 
 // Due to vulnerabilities
 val commonsIoVersion = "2.22.0"
-val rhinoVersion = "1.9.2"
+val rhinoVersion = "1.9.3"
 
 plugins {
     id("java-library")
